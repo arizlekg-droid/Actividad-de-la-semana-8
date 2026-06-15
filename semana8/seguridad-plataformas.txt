@@ -1,0 +1,5 @@
+1. Establecer un manual de convivencia digital acerca de derechos, deberes y concejos que sean viables para su implementación.
+2. Asignar roles dentro la comunidad para que todos sepan cuál es su función y qué deben acciones deben realizar.
+3. Utilizar siempre conexiones seguras y evitar ingresar a sitios sospechosos.
+4. Realizar copias de seguridad para tener un respaldo si se llega a perder o dañar la información.
+5. Encriptar información sensible o confidencial para que solo las personas autorizadas tangan acceso a ella.

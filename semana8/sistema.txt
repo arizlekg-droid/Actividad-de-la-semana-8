@@ -1,0 +1,4 @@
+uname -a: Me aparece la información general del sistema operativo que tiene el computador como el nombre del sistema, la fecha y hora de la versión del kernel y el tipo de procesador.
+whoami: Me muestra el nombre del usuario con el que estoy trabajando en la terminal.
+
+Es importante conocer la información del sistema cuando estamos en un servidor porque permite entender el entorno en el que se está trabajando, lo cual ayuda a utilizar los comandos adecuados según el sistema operativo, facilitando el trabajo al ahorrar tiempo y evitarlo hacerlo de forma manual. También, contribuye a una administración del sistema más segura y eficiente.

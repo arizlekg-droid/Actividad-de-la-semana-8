@@ -1,0 +1,9 @@
+La seguridad digital es una pieza muy importante y necesaria en las plataformas digitales comunitarias, siendo esta el elemento más vital para que funcione. Una de sus 
+principales razones es que, cuando los ciudadanos saben que su información está protegida, se sienten seguros para participar, reportar problemas y expresarse con mayor 
+libertad, conllevando que se vuelvan mas activos en la comunidad. Sin embargo, una plataforma que no garantiza seguridad genera desconfianza y termina siendo abandonada 
+y desechada por parte de los usuarios.  
+Además, la seguridad guarda y protege información confidencial de la plataforma misma, por lo que los datos almacenados, los reportes registrados, entre otros, deben estar 
+asegurados y encriptados frente a accesos no autorizados o ataques externos que puedan llegar a comprometerlos.
+En conclusión, la seguridad digital no protege solo datos, sino también a los participantes de las comunidades, siendo una condición necesaria al momento de utilizar
+herramientas digitales. Por lo tanto, siempre debe de estar presente para que cada persona que ingrese se sienta protegida y no vulnerada, generando un ambiente más
+propicio para la comunicación proactiva.
